@@ -1509,6 +1509,18 @@
  ],
  "armin": [
   {
+   "title": "Bob’s Company",
+   "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+   "date": "2026-11-28T00:00:00+00:00",
+   "summary": "Bob loves cars and is a former software engineer turned small business owner. In 1999, at the age of 21, he built a thingamabob and sold a few thousand copies when you could make money with that. Over the next 27 years…",
+   "seen": "2026-11-29T20:38:00.738937+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Always-shown personal essay with no clear fit to the three topics."
+   }
+  },
+  {
    "title": "Abolish Lock Poisoning",
    "url": "https://lucumr.pocoo.org/2026/11/25/poisoning/",
    "date": "2026-11-25T00:00:00+00:00",
@@ -2640,6 +2652,66 @@
   }
  ],
  "mario": [
+  {
+   "title": "Building an unpopular world",
+   "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
+   "date": "2026-11-29T18:19:26+00:00",
+   "summary": "recommended reading. \"What is striking about these results is that this is not a rejection of AI gone wrong. This is a rejection of AI gone right\"",
+   "label": "Recommended",
+   "seen": "2026-11-29T20:38:00.738937+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Recommended reading on public reaction to AI."
+   }
+  },
+  {
+   "title": "Supercharging transformer residual connections",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "date": "2026-11-28T09:31:29+00:00",
+   "summary": "recommended reading. neat idea and moonshot and thinking machines seem to have already adopted variants of it.",
+   "label": "Recommended",
+   "seen": "2026-11-29T20:38:00.738937+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Research on transformer residual connections."
+   }
+  },
+  {
+   "title": "Which Future?",
+   "url": "https://michaelnotebook.com/whichfuture/index.html",
+   "date": "2026-11-28T00:24:49+00:00",
+   "summary": "recommended reading. again by @michael_nielsen first time i saw the phrase \"external alignement\". read it in full, it is worth your time.",
+   "label": "Recommended",
+   "seen": "2026-11-29T20:38:00.738937+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Essay on AI futures and external alignment."
+   }
+  },
+  {
+   "title": "Neural Networks and Deep Learning",
+   "url": "https://neuralnetworksanddeeplearning.com/",
+   "date": "2026-11-27T23:03:44+00:00",
+   "summary": "recommended reading. when michael writes, i read. sad to see his book go. but many interesting thoughts in there and in his linked other writting.",
+   "label": "Recommended",
+   "seen": "2026-11-29T20:38:00.738937+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Free book on neural networks and deep learning."
+   }
+  },
   {
    "title": "Google DeepMind's Demis Hassabis: How AI could become dangerous (with Reid Hoffman) | Summit '26",
    "url": "https://www.youtube.com/watch?is=_7jKyxspeoPsB386&v=x7Z_1miRWB8&feature=youtu.be",
@@ -10925,18 +10997,6 @@
     "topics": [],
     "reason": "Always-shown full-feed blog; topics tagged from title."
    }
-  },
-  {
-   "title": "Opus 4.5: Better, Faster, Often Cheaper",
-   "url": "https://ampcode.com/news/opus-4.5",
-   "date": "2025-11-27T00:00:00+00:00",
-   "summary": "Claude Opus 4.5 is the new main model in Amp's smart mode, two days after we shipped it for you to try out. Only a week ago, we changed Amp's main model to Gemini 3 — a historic change , we said. It was the first time…",
-   "seen": "2025-11-27T00:00:00+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Always-shown full-feed blog; topics tagged from title."
-   }
   }
  ],
  "typesafe": [
@@ -11054,6 +11114,20 @@
   }
  ],
  "simon": [
+  {
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "date": "2026-11-28T17:45:40+00:00",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to…",
+   "seen": "2026-11-29T20:38:00.738937+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Using LLM-written code to produce illustrations instead of image models."
+   }
+  },
   {
    "title": "Three LLM inflection points in twelve months",
    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
@@ -12476,18 +12550,6 @@
    "date": "2025-12-09T00:00:00+00:00",
    "summary": "",
    "seen": "2025-12-09T00:00:00+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Always-shown full-feed blog; topics tagged from title."
-   }
-  },
-  {
-   "title": "Highlights from my appearance on the Data Renegades podcast with CL Kao and Dori Wilson",
-   "url": "https://simonwillison.net/2025/Nov/26/data-renegades-podcast/",
-   "date": "2025-11-26T00:00:00+00:00",
-   "summary": "",
-   "seen": "2025-11-26T00:00:00+00:00",
    "verdict": {
     "relevant": false,
     "topics": [],
@@ -14163,20 +14225,6 @@
     "relevant": true,
     "topics": [
      "ai"
-    ],
-    "reason": "Always-shown full-feed blog; topics tagged from title."
-   }
-  },
-  {
-   "title": "Code security for software engineers",
-   "url": "https://newsletter.pragmaticengineer.com/p/code-security",
-   "date": "2025-11-26T16:45:55.761000+00:00",
-   "summary": "Johannes Dahse, VP of Code Security at Sonar, breaks down where vulnerabilities really come from, how developers can prevent them, and how AI is reshaping the security landscape.",
-   "seen": "2025-11-26T16:45:55.761000+00:00",
-   "verdict": {
-    "relevant": true,
-    "topics": [
-     "backend"
     ],
     "reason": "Always-shown full-feed blog; topics tagged from title."
    }
