@@ -756,6 +756,18 @@
  ],
  "openai": [
   {
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "date": "2026-12-01T16:30:00+00:00",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "seen": "2026-12-01T20:37:42.006975+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Partnership announcement with no technical detail."
+   }
+  },
+  {
    "title": "Netomi unlocks the agentic web for the enterprise",
    "url": "https://openai.com/business/customer-stories/netomi-2026",
    "date": "2026-11-30T08:00:00+00:00",
@@ -1489,18 +1501,6 @@
     "relevant": false,
     "topics": [],
     "reason": "Customer case study centered on CSAT results."
-   }
-  },
-  {
-   "title": "Work at the Frontier: AI’s effect on freelance work",
-   "url": "https://openai.com/index/ai-effect-on-freelance-work",
-   "date": "2026-11-10T07:00:00+00:00",
-   "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-   "seen": "2026-11-10T20:40:33.052482+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Labor market research, not engineering."
    }
   }
  ],
@@ -2649,6 +2649,21 @@
   }
  ],
  "mario": [
+  {
+   "title": "The man who keeps over 20% of the Internet running",
+   "url": "https://review.firstround.com/dane-knecht-cloudflare/",
+   "date": "2026-12-01T16:32:19+00:00",
+   "summary": "recommended reading. \"Dane’s probably the person I’ve tried to fire the most\"",
+   "label": "Recommended",
+   "seen": "2026-12-01T20:37:42.006975+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "backend"
+    ],
+    "reason": "Profile of Cloudflare's CTO and running internet-scale infrastructure."
+   }
+  },
   {
    "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
    "url": "https://cirg.org/statements/1/?dedupe",
@@ -12529,6 +12544,20 @@
   }
  ],
  "pragmatic": [
+  {
+   "title": "Inside Ramp's AI Transformation",
+   "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+   "date": "2026-12-01T16:17:11+00:00",
+   "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
+   "seen": "2026-12-01T20:37:42.006975+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "How a company adopted AI across engineering, with concrete decisions."
+   }
+  },
   {
    "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
    "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
