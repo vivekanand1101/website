@@ -2650,6 +2650,21 @@
  ],
  "mario": [
   {
+   "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+   "url": "https://cirg.org/statements/1/?dedupe",
+   "date": "2026-11-30T23:23:52+00:00",
+   "summary": "recommended reading. \"the scale of the new attack is galactic.\" whoop whoop, we'll live another day.",
+   "label": "Recommended",
+   "seen": "2026-12-01T03:00:43.623317+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "backend"
+    ],
+    "reason": "Always-shown post linking a technical assessment of new lattice cryptography attacks, which falls under security engineering."
+   }
+  },
+  {
    "title": "Building an unpopular world",
    "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
    "date": "2026-11-29T18:19:26+00:00",
@@ -7047,21 +7062,6 @@
     "topics": [],
     "reason": "Always-shown full-feed blog; topics tagged from title."
    }
-  },
-  {
-   "title": "Writing a good CLAUDE.md",
-   "url": "https://www.humanlayer.dev/blog/writing-a-good-claude-md",
-   "date": "2025-12-01T01:09:14+00:00",
-   "summary": "Recommended reading by @dexhorthy Applies to just as well. Progressive disclosure in is great for big mono-repos. Here's my pi-mono. It's actually a little text adventure :)",
-   "label": "Recommended",
-   "seen": "2025-12-01T01:09:14+00:00",
-   "verdict": {
-    "relevant": true,
-    "topics": [
-     "ai"
-    ],
-    "reason": "Always-shown full-feed blog; topics tagged from title."
-   }
   }
  ],
  "meta": [
@@ -7405,6 +7405,20 @@
   }
  ],
  "cloudflare": [
+  {
+   "title": "Post-quantum cryptography is still safe",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "date": "2026-12-01T01:04:14+00:00",
+   "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and…",
+   "seen": "2026-12-01T03:00:43.623317+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "backend"
+    ],
+    "reason": "Technical analysis of whether new lattice attacks threaten deployed post-quantum cryptography, which is substantive security engineering."
+   }
+  },
   {
    "title": "Introducing Search for Agents",
    "url": "https://blog.cloudflare.com/search-for-agents/",
