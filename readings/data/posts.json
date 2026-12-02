@@ -10971,18 +10971,6 @@
     "topics": [],
     "reason": "Always-shown full-feed blog; topics tagged from title."
    }
-  },
-  {
-   "title": "Amp Frontier Corporation",
-   "url": "https://ampcode.com/news/amp-frontier-corporation",
-   "date": "2025-12-02T00:00:00+00:00",
-   "summary": "Amp is becoming a separate company. We're spinning out of Sourcegraph to become an independent research lab. Our goal: let software builders harness the full power of artificial intelligence. We believe the way we…",
-   "seen": "2025-12-02T00:00:00+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Always-shown full-feed blog; topics tagged from title."
-   }
   }
  ],
  "typesafe": [
@@ -11100,6 +11088,20 @@
   }
  ],
  "simon": [
+  {
+   "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "date": "2026-11-29T23:58:09+00:00",
+   "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over…",
+   "seen": "2026-12-02T03:00:44.565803+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Always shown; podcast discussion of how AI coding agents have changed software engineering practice."
+   }
+  },
   {
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -14371,6 +14373,18 @@
   }
  ],
  "nikunj": [
+  {
+   "title": "Beat the Labs or Become One",
+   "url": "https://writing.nikunjk.com/p/beat-the-labs-or-become-one",
+   "date": "2026-12-01T23:33:36+00:00",
+   "summary": "Mid-stage software companies are squeezed by AI-native startups, hyperscalers and capital that only funds labs. Why the messy middle is turning into holdcos.",
+   "seen": "2026-12-02T03:00:44.565803+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Always shown; business strategy essay about software companies and AI labs with no engineering substance, so no topics fit."
+   }
+  },
   {
    "title": "The Bridge",
    "url": "https://writing.nikunjk.com/p/the-bridge",
