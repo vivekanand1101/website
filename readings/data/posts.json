@@ -1,6 +1,18 @@
 {
  "anthropic": [
   {
+   "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "",
+   "seen": "2026-12-02T20:37:22.799308+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "A user wellbeing study, with no engineering content."
+   }
+  },
+  {
    "title": "Migrating our Messages API to Rust",
    "url": "https://www.anthropic.com/research/migrating-api-to-rust",
    "date": "2026-11-25T00:00:00+00:00",
@@ -740,21 +752,33 @@
     ],
     "reason": "A benchmark for agentic bioinformatics research, an evals writeup."
    }
-  },
-  {
-   "title": "An update on recent Claude Code quality reports",
-   "url": "https://www.anthropic.com/research/april-23-postmortem",
-   "date": "2026-04-23T00:00:00+00:00",
-   "summary": "",
-   "seen": "2026-10-19T14:51:25.580290+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Always-shown full-feed blog; topics tagged from title."
-   }
   }
  ],
  "openai": [
+  {
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "date": "2026-12-02T20:00:00+00:00",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "seen": "2026-12-02T20:37:22.799308+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Economic research on business usage trends, not technical."
+   }
+  },
+  {
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "seen": "2026-12-02T20:37:22.799308+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Product availability announcement with no technical detail."
+   }
+  },
   {
    "title": "OpenAI and AWS expand partnership at re:Invent",
    "url": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -1477,30 +1501,6 @@
     "relevant": false,
     "topics": [],
     "reason": "Product announcement with no technical detail."
-   }
-  },
-  {
-   "title": "Closing the AI guidance gap in education",
-   "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-   "date": "2026-11-10T09:00:00+00:00",
-   "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-   "seen": "2026-11-10T20:40:33.052482+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Education policy and research, not engineering."
-   }
-  },
-  {
-   "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-   "url": "https://openai.com/index/singapore-airlines-travel-work",
-   "date": "2026-11-10T08:00:00+00:00",
-   "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-   "seen": "2026-11-12T20:37:32.252722+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Customer case study centered on CSAT results."
    }
   }
  ],
@@ -7421,6 +7421,18 @@
  ],
  "cloudflare": [
   {
+   "title": "Varlock is joining Cloudflare",
+   "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+   "date": "2026-12-02T14:00:00+00:00",
+   "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production,…",
+   "seen": "2026-12-02T20:37:22.799308+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Acquisition news with little technical substance."
+   }
+  },
+  {
    "title": "Post-quantum cryptography is still safe",
    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
    "date": "2026-12-01T01:04:14+00:00",
@@ -12547,6 +12559,20 @@
  ],
  "pragmatic": [
   {
+   "title": "How Ramp builds with AI",
+   "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+   "date": "2026-12-02T16:56:36+00:00",
+   "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+   "seen": "2026-12-02T20:37:22.799308+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Covers how Ramp built its own coding agent and automated code review."
+   }
+  },
+  {
    "title": "Inside Ramp's AI Transformation",
    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
    "date": "2026-12-01T16:17:11+00:00",
@@ -14214,20 +14240,6 @@
    "verdict": {
     "relevant": false,
     "topics": [],
-    "reason": "Always-shown full-feed blog; topics tagged from title."
-   }
-  },
-  {
-   "title": "A pragmatic guide to LLM evals for devs",
-   "url": "https://newsletter.pragmaticengineer.com/p/evals",
-   "date": "2025-12-02T17:19:57.032000+00:00",
-   "summary": "Evals are a new toolset for any and all AI engineers – and software engineers should also know about them. Move from guesswork to a systematic engineering process for improving AI quality.",
-   "seen": "2025-12-02T17:19:57.032000+00:00",
-   "verdict": {
-    "relevant": true,
-    "topics": [
-     "ai"
-    ],
     "reason": "Always-shown full-feed blog; topics tagged from title."
    }
   }
