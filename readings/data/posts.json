@@ -13,6 +13,18 @@
    }
   },
   {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Policy-style joint statement with no technical detail."
+   }
+  },
+  {
    "title": "Migrating our Messages API to Rust",
    "url": "https://www.anthropic.com/research/migrating-api-to-rust",
    "date": "2026-11-25T00:00:00+00:00",
@@ -738,23 +750,47 @@
     "topics": [],
     "reason": "Domain science, policy or social research without engineering substance for this list."
    }
+  }
+ ],
+ "openai": [
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "date": "2026-12-03T14:00:00+00:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Customer case study."
+   }
   },
   {
-   "title": "Evaluating Claude’s bioinformatics research capabilities with BioMysteryBench",
-   "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-   "date": "2026-04-29T00:00:00+00:00",
-   "summary": "",
-   "seen": "2026-10-21T01:28:56.959577+00:00",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "date": "2026-12-03T12:00:00+00:00",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
    "verdict": {
     "relevant": true,
     "topics": [
      "ai"
     ],
-    "reason": "A benchmark for agentic bioinformatics research, an evals writeup."
+    "reason": "Explains static evals, training-time monitoring and adversarial auditing for measuring model alignment."
    }
-  }
- ],
- "openai": [
+  },
+  {
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "date": "2026-12-03T08:00:00+00:00",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Customer story about a law firm."
+   }
+  },
   {
    "title": "The demand for frontier intelligence",
    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -777,6 +813,18 @@
     "relevant": false,
     "topics": [],
     "reason": "Customer case study about a CIO using a product, with no technical engineering content."
+   }
+  },
+  {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "date": "2026-12-02T08:00:00+00:00",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Joint policy statement with no technical detail."
    }
   },
   {
@@ -1451,54 +1499,6 @@
     "relevant": false,
     "topics": [],
     "reason": "Customer case study focused on business outcomes with no technical substance."
-   }
-  },
-  {
-   "title": "Holiday Extras is rethinking what it can build with Codex",
-   "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-   "date": "2026-11-12T09:30:00+00:00",
-   "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-   "seen": "2026-11-12T20:37:32.252722+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Customer case study focused on business outcomes."
-   }
-  },
-  {
-   "title": "Gilbert + Tobin rethinks the business of law with AI",
-   "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-   "date": "2026-11-12T00:00:00+00:00",
-   "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
-   "seen": "2026-11-11T03:00:43.263492+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Customer case study interview about a law firm's AI adoption, with no technical engineering content."
-   }
-  },
-  {
-   "title": "Supporting research on AI and children’s safety",
-   "url": "https://openai.com/index/children-first-declaration",
-   "date": "2026-11-12T00:00:00+00:00",
-   "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-   "seen": "2026-11-12T20:37:32.252722+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Research funding and policy announcement."
-   }
-  },
-  {
-   "title": "ChatGPT Ads increases its market presence in 44 countries",
-   "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-   "date": "2026-11-12T00:00:00+00:00",
-   "summary": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
-   "seen": "2026-11-17T20:37:58.993199+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Ads reseller business news."
    }
   }
  ],
@@ -7079,6 +7079,21 @@
  ],
  "meta": [
   {
+   "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+   "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+   "date": "2026-12-02T18:00:15+00:00",
+   "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the…",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai",
+     "backend"
+    ],
+    "reason": "Technical cryptanalysis results on AEGIS-128L found with AI assistance."
+   }
+  },
+  {
    "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
    "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
    "date": "2026-11-18T17:00:00+00:00",
@@ -7418,6 +7433,20 @@
   }
  ],
  "cloudflare": [
+  {
+   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "date": "2026-12-03T12:13:29+00:00",
+   "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully…",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "backend"
+    ],
+    "reason": "Infrastructure and security engineering plan for moving a large network to post-quantum cryptography."
+   }
+  },
   {
    "title": "Varlock is joining Cloudflare",
    "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
@@ -9451,6 +9480,20 @@
  ],
  "amp": [
   {
+   "title": "Hot-Swappable Orbs",
+   "url": "https://ampcode.com/news/orb-cleanup",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "We're making orbs hot-swappable and temporary, for flexibility and security. Hot-swappable means you can switch a thread to a different orb size or provider mid-flight, one of our biggest requests. Temporary means Amp…",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Always shown feed."
+   }
+  },
+  {
    "title": "Threads HTTP API",
    "url": "https://ampcode.com/news/thread-creation-api",
    "date": "2026-12-02T00:00:00+00:00",
@@ -9463,6 +9506,18 @@
      "backend"
     ],
     "reason": "Full-feed blog post announcing an HTTP API that lets automated systems hand work to coding agents."
+   }
+  },
+  {
+   "title": "Amp on Apple Watch",
+   "url": "https://ampcode.com/news/amp-on-apple-watch",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "Sometimes you get your best ideas when you're on a run or a hike, or anywhere but sitting in front of a computer. That's why we made the Apple Watch app for Amp. Now, on your watch, you can ask Puck to do anything in…",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Always shown feed."
    }
   },
   {
@@ -12572,6 +12627,18 @@
  ],
  "pragmatic": [
   {
+   "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+   "date": "2026-12-03T17:20:57+00:00",
+   "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+   "seen": "2026-12-03T20:37:16.775829+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Always shown feed."
+   }
+  },
+  {
    "title": "How Ramp builds with AI",
    "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
    "date": "2026-12-02T16:56:36+00:00",
@@ -14238,18 +14305,6 @@
    "date": "2025-12-04T17:29:35.610000+00:00",
    "summary": "Also: senior engineers might be more efficient with AI tools than juniors, Anthropic and Claude Code on a roll, and more.",
    "seen": "2025-12-04T17:29:35.610000+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Always-shown full-feed blog; topics tagged from title."
-   }
-  },
-  {
-   "title": "Being a founding engineer at an AI startup",
-   "url": "https://newsletter.pragmaticengineer.com/p/being-a-founding-engineer-at-an-ai",
-   "date": "2025-12-03T16:28:15.536000+00:00",
-   "summary": "Michelle Lim shares how to evaluate early-stage startup roles, negotiate equity, and grow into a high-impact founding engineer.",
-   "seen": "2025-12-03T16:28:15.536000+00:00",
    "verdict": {
     "relevant": false,
     "topics": [],
