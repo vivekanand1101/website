@@ -768,6 +768,30 @@
    }
   },
   {
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "date": "2026-12-02T20:00:00+00:00",
+   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "seen": "2026-12-03T03:01:11.132757+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Customer case study about a CIO using a product, with no technical engineering content."
+   }
+  },
+  {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "date": "2026-12-02T01:05:00+00:00",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "seen": "2026-12-03T03:01:11.132757+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Partnership announcement with no technical detail."
+   }
+  },
+  {
    "title": "Bringing dots to more people in ChatGPT",
    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
    "date": "2026-12-02T00:00:00+00:00",
@@ -777,6 +801,30 @@
     "relevant": false,
     "topics": [],
     "reason": "Product availability announcement with no technical detail."
+   }
+  },
+  {
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "seen": "2026-12-03T03:01:11.132757+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Customer case study about a company adopting a security product, mostly marketing rather than technical substance."
+   }
+  },
+  {
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "seen": "2026-12-03T03:01:11.132757+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Customer story promoting model usage at a testing startup rather than a technical engineering write-up."
    }
   },
   {
@@ -1451,56 +1499,6 @@
     "relevant": false,
     "topics": [],
     "reason": "Ads reseller business news."
-   }
-  },
-  {
-   "title": "ChatGPT Plus for veterans and servicemembers",
-   "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-   "date": "2026-11-11T08:00:00+00:00",
-   "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-   "seen": "2026-11-12T20:37:32.252722+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Promotional program news, nothing technical."
-   }
-  },
-  {
-   "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-   "url": "https://openai.com/index/jiostar-vijay-seshadri",
-   "date": "2026-11-11T00:00:00+00:00",
-   "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-   "seen": "2026-11-12T20:37:32.252722+00:00",
-   "verdict": {
-    "relevant": true,
-    "topics": [
-     "ai"
-    ],
-    "reason": "Production lessons on evals and guardrails for AI discovery at 500M-user scale."
-   }
-  },
-  {
-   "title": "Helping caregivers use AI in everyday life",
-   "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-   "date": "2026-11-10T12:00:00+00:00",
-   "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-   "seen": "2026-11-10T20:40:33.052482+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Education workshops, not engineering."
-   }
-  },
-  {
-   "title": "Introducing Businesses in ChatGPT",
-   "url": "https://openai.com/index/introducing-businesses-chatgpt",
-   "date": "2026-11-10T10:00:00+00:00",
-   "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-   "seen": "2026-11-10T20:40:33.052482+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Product announcement with no technical detail."
    }
   }
  ],
@@ -9452,6 +9450,21 @@
   }
  ],
  "amp": [
+  {
+   "title": "Threads HTTP API",
+   "url": "https://ampcode.com/news/thread-creation-api",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "You can now create Amp orb threads, read agent responses, and post follow-up messages through the HTTP API. This makes it easy for any automated system to delegate work to Amp: Investigate alerts. An error tracker or…",
+   "seen": "2026-12-03T03:01:11.132757+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai",
+     "backend"
+    ],
+    "reason": "Full-feed blog post announcing an HTTP API that lets automated systems hand work to coding agents."
+   }
+  },
   {
    "title": "Puck in the Car",
    "url": "https://ampcode.com/news/puck-in-the-car",
