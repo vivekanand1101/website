@@ -7062,19 +7062,6 @@
     "topics": [],
     "reason": "Always-shown full-feed blog; topics tagged from title."
    }
-  },
-  {
-   "title": "Everyone in Seattle Hates AI — Jonathon Ready",
-   "url": "https://jonready.com/blog/posts/everyone-in-seattle-hates-ai.html",
-   "date": "2025-12-04T02:54:57+00:00",
-   "summary": "Recommended reading, albeit anecdotal.",
-   "label": "Recommended",
-   "seen": "2025-12-04T02:54:57+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Always-shown full-feed blog; topics tagged from title."
-   }
   }
  ],
  "meta": [
@@ -9491,6 +9478,20 @@
      "ai"
     ],
     "reason": "Always shown feed."
+   }
+  },
+  {
+   "title": "Web Use in Orbs",
+   "url": "https://ampcode.com/news/web-use-in-orbs",
+   "date": "2026-12-03T00:00:00+00:00",
+   "summary": "Your orbs can now use the web for you: Order 250 cards with our company's logo and QR code from SilkCards. Make a holiday card on Minted and get it ready to send out. Create new AWS and Azure isolated testing accounts,…",
+   "seen": "2026-12-04T03:03:03.080963+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Always-shown post announcing that Amp's agent orbs can now use the web for the user, which is AI agent tool use."
    }
   },
   {
