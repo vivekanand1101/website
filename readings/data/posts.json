@@ -1,6 +1,18 @@
 {
  "anthropic": [
   {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "date": "2026-12-05T00:00:00+00:00",
+   "summary": "",
+   "seen": "2026-12-05T20:37:24.254334+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "A joint public statement urging post-quantum adoption, with little technical detail."
+   }
+  },
+  {
    "title": "Wellbeing and AI use: A study of 2,000 Claude users",
    "url": "https://www.anthropic.com/research/wellbeing-ai-use",
    "date": "2026-12-02T00:00:00+00:00",
@@ -738,21 +750,21 @@
     ],
     "reason": "Sandboxing and isolation architecture for running Claude safely."
    }
-  },
-  {
-   "title": "How people ask Claude for personal guidance",
-   "url": "https://www.anthropic.com/research/claude-personal-guidance",
-   "date": "2026-04-30T00:00:00+00:00",
-   "summary": "",
-   "seen": "2026-10-21T01:28:56.959577+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Domain science, policy or social research without engineering substance for this list."
-   }
   }
  ],
  "openai": [
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "date": "2026-12-05T09:00:00+00:00",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "seen": "2026-12-05T20:37:24.254334+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Same joint statement, mostly advocacy with no engineering detail to learn from."
+   }
+  },
   {
    "title": "Expanding AI access for California’s public servants",
    "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -843,7 +855,7 @@
    "title": "Joint statement on transition to post-quantum cryptography",
    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "date": "2026-12-02T08:00:00+00:00",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "seen": "2026-12-03T20:37:16.775829+00:00",
    "verdict": {
     "relevant": false,
@@ -1487,18 +1499,6 @@
     "relevant": false,
     "topics": [],
     "reason": "Customer case study about Shield using OpenAI agents, not a technical engineering post."
-   }
-  },
-  {
-   "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-   "url": "https://openai.com/index/amplitude",
-   "date": "2026-11-12T20:00:00+00:00",
-   "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-   "seen": "2026-11-12T20:37:32.252722+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Customer story about a product agent with little technical detail."
    }
   }
  ],
@@ -2647,6 +2647,21 @@
   }
  ],
  "mario": [
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://microsoft.github.io/FreeHand/",
+   "date": "2026-12-05T19:36:32+00:00",
+   "summary": "recommended reading. MS learns pi's lessons, creates an even simpler harness, and gers a bit of improvement. lots of caveats.",
+   "label": "Recommended",
+   "seen": "2026-12-05T20:37:24.254334+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Full-feed pick about simpler agent harnesses."
+   }
+  },
   {
    "title": "Intellectual Debt After Generative AI | NOEMA",
    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
