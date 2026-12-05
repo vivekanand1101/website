@@ -766,6 +766,18 @@
    }
   },
   {
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "date": "2026-12-04T00:00:00+00:00",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "seen": "2026-12-05T03:01:16.434628+00:00",
+   "verdict": {
+    "relevant": false,
+    "topics": [],
+    "reason": "Customer case study promoting Codex, with no substantive technical detail."
+   }
+  },
+  {
    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
    "url": "https://openai.com/business/customer-stories/intuit",
    "date": "2026-12-03T14:00:00+00:00",
@@ -1487,18 +1499,6 @@
     "relevant": false,
     "topics": [],
     "reason": "Customer story about a product agent with little technical detail."
-   }
-  },
-  {
-   "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-   "url": "https://openai.com/business/customer-stories/amplitude",
-   "date": "2026-11-12T20:00:00+00:00",
-   "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-   "seen": "2026-11-13T03:01:37.136519+00:00",
-   "verdict": {
-    "relevant": false,
-    "topics": [],
-    "reason": "Customer case study promoting OpenAI usage rather than a technical engineering post."
    }
   }
  ],
@@ -2647,6 +2647,21 @@
   }
  ],
  "mario": [
+  {
+   "title": "Intellectual Debt After Generative AI | NOEMA",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "date": "2026-12-05T01:03:28+00:00",
+   "summary": "recommended reading.",
+   "label": "Recommended",
+   "seen": "2026-12-05T03:01:16.434628+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Always-shown post: an essay on the intellectual debt that generative AI creates, so the ai topic fits."
+   }
+  },
   {
    "title": "The man who keeps over 20% of the Internet running",
    "url": "https://review.firstround.com/dane-knecht-cloudflare/",
