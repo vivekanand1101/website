@@ -4,12 +4,26 @@
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "date": "2026-12-05T00:00:00+00:00",
-   "summary": "",
+   "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to…",
    "seen": "2026-12-05T20:37:24.254334+00:00",
    "verdict": {
     "relevant": false,
     "topics": [],
     "reason": "A joint public statement urging post-quantum adoption, with little technical detail."
+   }
+  },
+  {
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "date": "2026-12-04T00:00:00+00:00",
+   "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+   "seen": "2026-12-06T20:37:14.275177+00:00",
+   "verdict": {
+    "relevant": true,
+    "topics": [
+     "ai"
+    ],
+    "reason": "Technical discussion of using pretraining loss curves to track frontier model progress and its limits."
    }
   },
   {
@@ -207,7 +221,7 @@
    "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
    "url": "https://www.anthropic.com/news/s1-sec",
    "date": "2026-10-26T00:00:00+00:00",
-   "summary": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+   "summary": "",
    "seen": "2026-10-27T03:09:01.794125+00:00",
    "verdict": {
     "relevant": false,
@@ -734,21 +748,6 @@
      "ai"
     ],
     "reason": "Coding agents applied to empirical research workflows."
-   }
-  },
-  {
-   "title": "How we contain Claude across products",
-   "url": "https://www.anthropic.com/research/how-we-contain-claude",
-   "date": "2026-05-25T00:00:00+00:00",
-   "summary": "",
-   "seen": "2026-10-19T14:51:25.580290+00:00",
-   "verdict": {
-    "relevant": true,
-    "topics": [
-     "ai",
-     "backend"
-    ],
-    "reason": "Sandboxing and isolation architecture for running Claude safely."
    }
   }
  ],
