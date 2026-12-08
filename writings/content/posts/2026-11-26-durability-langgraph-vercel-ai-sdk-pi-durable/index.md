@@ -15,27 +15,27 @@ tags:
   - "system-design"
 ---
 
-When we a server running in production, there are many things that can go wrong. The node can crash, someone in the datacenter can trip over a wire and unplug your server's cables.
+When we have a server running in production, there are many things that can go wrong. The node can crash, someone in the datacenter can trip over a wire and unplug your server's cables.
 
-If you have written your pogram state in memory, which happens to be volatile, you could end up with losing state. A software that keeps the program state functional across crashing is a durable software
+If you have written your program state in memory, which happens to be volatile, you could end up losing state. A software that keeps the program state functional across crashes is durable software.
 
-For an API, the responses are usually faster but, for an AI agent, the turns are slower and potentially hours and days. It can involve multiple rounds of trips communication b/w the models, harness and tools given to the models. This means, there is a lot of state to track and the cost of repeating all the steps is not just expensive but, could potentially have unwanted side effects like making a payment twice.
+For an API, the responses are usually faster but, for an AI agent, the turns are slower and can take hours or even days. It can involve multiple round trips between the models, harness and tools given to the models. This means, there is a lot of state to track and repeating all the steps is not just expensive but could also have unwanted side effects like making a payment twice.
 
-For a new project that we are building at VI, I thought of comparing the common frameworks for building AI agents - Langchain's Langgraph, Vercel's AI SDK and Earendil's pi durable
+For a new project that we are building at VI, I thought of comparing the common frameworks for building AI agents - LangChain's LangGraph, Vercel's AI SDK and Earendil's Pi Durable.
 
 The examples below are shortened from a prototype for that project, with imports, schemas, and app helpers omitted.
 
-## Langchain's Langgraph
+## LangChain's LangGraph
 
 The oldest and most widely used. It has the most abstraction out of all. It wants you to imagine the agentic loop as a stateful graph where each node can itself be a graph as well.
 
-You get durability by the concept of **checkpointers**. Every node saves their result in the db after they are executed.
+You get durability by the concept of **checkpointers**. Every node saves its result in the db after they are executed.
 
 1. The checkpointer is just an object which essentially wraps a connection with a particular identifier for the thread
 
-2. Nothing inside a node gets saved. So a crash in the middle of the node run, re-runs the whole node and it's side effects can repeat
+2. Nothing inside a node gets saved. So a crash in the middle of a node re-runs the whole node and its side effects can repeat
 
-3. Multiple processes work but, nothing stops 2 runs on the same thread at once - you have to manage your own lock
+3. Multiple processes work, but nothing stops 2 runs on the same thread at once - you have to manage your own lock
 
 4. After a restart, if a thread has unfinished work, the app will have to explicitly resume the same thread. Pass `null` as input to `graph.invoke` and reuse the original `thread_id`.
 
@@ -115,19 +115,19 @@ async function answer(question: string, policy: string) {
 
 ## Earendil's Pi Durable
 
-Among the frameworks that I compared. Pi durable had the least amount of moving parts. It happens to be the closes to the basic agent loop as well. It is the newest among the three and currently experimental.
+Among the frameworks I compared, Pi Durable had the fewest moving parts. It happens to be the closest to the basic agent loop as well. It is the newest among the three and currently experimental.
 
-It provides you with flexibility to create your own storage backend that you could use. It works as follows:
+It gives you the flexibility to plug in your own storage backend. It works as follows:
 
 1. Every user message, model call, tool call and each of the responses are stored in the storage
 
 2. Every tool call is a state machine in itself
 
-3. You can mark a tool as **replay safe**.  meaning, pi is free to re-execute it. Side effects inside it can happen twice, so this is where you need an idempotency key. If not specified as replay safe, pi will not re-execute it and model will get an interrupted tool call as a result.
+3. You can mark a tool as **replay safe**, meaning pi is free to re-execute it. Side effects inside it can happen twice, so this is where you need an idempotency key. If not specified as replay safe, pi will not re-execute it and the model will get an interrupted tool call as a result.
 
-4. Allows for multi player conversations and forking of a conversation naturally
+4. Allows for multiplayer conversations and forking of a conversation naturally
 
-5. After the crash, the boot can directly restart the pending and interrupted tasks
+5. After a crash, it can restart the pending and interrupted tasks on boot
 
 6. Partial answers are saved while they stream, about every 100 ms, so a crash mid-answer doesn't lose what was already shown.
 
@@ -137,11 +137,11 @@ It provides you with flexibility to create your own storage backend that you cou
 
 ### The disadvantages
 
-1. Only one process can access the storage that means only one pod (if you are using k8s) of the agent will run. If you want to use same database for multiple agents, in postgres one way to do that is to use different schemas for different agents.
+1. Only one process can access the storage, which means only one pod (if you are using k8s) of the agent will run. If you want to use the same database for multiple agents, in Postgres one way to do that is to use different schemas for different agents.
 
-   During deployment, we will have to be careful that only one storage is using the db at that time and thus needs some handling like a lease on the storage
+   During deployment, we will have to be careful that only one storage is using the db at that time and this needs some handling like a lease on the storage
 
-2. The package is experimental and is prone to breaking apis
+2. The package is experimental and is prone to breaking APIs
 
 In the coach prototype, the handbook lookup is safe to repeat. The reminder tool leaves `replay` unset because repeating the call could schedule a second reminder.
 
