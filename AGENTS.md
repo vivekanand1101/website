@@ -9,12 +9,11 @@ One repository and one build serve every section:
 |---|---|---|
 | `/` | About (home page) | React + TypeScript + Vite (`src/`, `public/`) |
 | `/writing/` | Writing | Hugo (`writings/`) |
-| `/reading/` | Reading | Python standard library (`readings/`) |
 | `/slops/` | AI projects and Kerai Race | Python index (`slops/`), static game (`public/slops/`) |
 
 `shared/site.css` holds the palette, type, header and footer for all three. The header
 markup lives in `src/components/Navigation.tsx`, `writings/layouts/partials/header.html`
-and `readings/template.html`; change all three together.
+and `slops/build.py`; change them together.
 
 ## Repository
 
@@ -30,7 +29,7 @@ and `readings/template.html`; change all three together.
 
 ### Home page (`src/components/`)
 
-1. **Navigation** - Vivek Anand, Writing, Reading, About
+1. **Navigation** - Vivek Anand, Writing, Slops, About
 2. **Hero** - One short intro with no visible heading: product engineer (backend roots, works across the product lifecycle, Barq and Virtual Internships), cricket then table tennis, remote for now; contact lives in the footer only; portrait
 3. **Footer**
 
@@ -38,11 +37,6 @@ and `readings/template.html`; change all three together.
 
 - 10 published WordPress posts with `originalUrl` front matter; the rest are drafts.
 - New post: `hugo new content posts/my-new-post/index.md -s writings`.
-
-### Reading (`readings/`)
-
-- A daily Claude routine follows `readings/ROUTINE.md` and commits `readings/data/posts.json`.
-- `readings/CRITERIA.md` decides which company-blog posts are kept.
 
 ## Shared game key settings
 
