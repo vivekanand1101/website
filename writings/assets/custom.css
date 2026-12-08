@@ -1,41 +1,5 @@
 /* Writing pages. Palette, header and footer come from shared/site.css. */
 
-/* Home */
-.year { font-size: 16px; color: var(--muted); font-weight: 400; margin: 40px 0 8px; }
-.posts { list-style: none; padding: 0; margin: 0; }
-.posts li { display: flex; gap: 20px; padding: 4px 0; }
-.posts time {
-  flex: 0 0 4.5em;
-  color: var(--muted);
-  font-size: 16px;
-  font-variant-numeric: tabular-nums;
-  padding-top: 2px;
-}
-.posts a { color: var(--text); text-decoration: none; }
-.posts a:hover { text-decoration: underline; }
-
-/* The years nothing was written: a dotted trail through the silence. */
-.gap {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 10px;
-  margin: 36px 0 0;
-  padding-left: calc(72px + 20px); /* the date column plus its gap */
-  color: var(--muted);
-}
-.gap-trail {
-  width: 1px;
-  height: 36px;
-  margin-left: 2px;
-  background: repeating-linear-gradient(to bottom, currentColor 0 2px, transparent 2px 7px);
-  opacity: .55;
-}
-.gap-trail:first-child { -webkit-mask: linear-gradient(transparent, #000); mask: linear-gradient(transparent, #000); }
-.gap-trail:last-child { -webkit-mask: linear-gradient(#000, transparent); mask: linear-gradient(#000, transparent); }
-.gap-text { font-style: italic; font-size: 17px; letter-spacing: .01em; }
-.gap + .year { margin-top: 20px; }
-
 /* Article */
 h1, h2, h3, h4 { line-height: 1.3; font-weight: 700; }
 h1 { font-size: 32px; margin: 0 0 8px; }
@@ -88,9 +52,6 @@ th, td { border-bottom: 1px solid var(--rule); padding: 6px 8px; text-align: lef
 .tags a { color: var(--muted); margin-right: 12px; }
 
 @media (max-width: 560px) {
-  .posts li { flex-direction: column; gap: 0; padding: 8px 0; }
-  .posts time { flex: none; font-size: 14px; }
-  .gap { padding-left: 0; }
   .post-nav { flex-direction: column; }
 }
 

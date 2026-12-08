@@ -8,7 +8,7 @@ One repository and one build serve every section:
 | Path | Section | Source |
 |---|---|---|
 | `/` | About (home page) | React + TypeScript + Vite (`src/`, `public/`) |
-| `/writing/` | Writing | Hugo (`writings/`) |
+| `/writing/posts/` | Posts (listed on the home page; `/writing/` redirects to `/#writing`) | Hugo (`writings/`) |
 | `/slops/` | AI projects and Kerai Race | Python index (`slops/`), static game (`public/slops/`) |
 
 `shared/site.css` holds the palette, type, header and footer for all three. The header
@@ -29,9 +29,10 @@ and `slops/build.py`; change them together.
 
 ### Home page (`src/components/`)
 
-1. **Navigation** - Vivek Anand, About, Slops, Writing
+1. **Navigation** - Vivek Anand, About, Slops
 2. **Hero** - One short intro with no visible heading: software engineer (backend roots, works across the product lifecycle, Barq and Virtual Internships), remote for now; contact lives in the footer only; portrait with no caption
-3. **Footer**
+3. **Writing** - Every published post, grouped by year. `scripts/build-posts.mjs` asks Hugo for the list (`hugo list published`) and writes `src/generated/posts.json` before each dev or build run
+4. **Footer**
 
 ### Writing (`writings/`)
 

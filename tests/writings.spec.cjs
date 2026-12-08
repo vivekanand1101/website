@@ -33,11 +33,16 @@ const POSTS_WITH_IMAGES = [
 ];
 
 test.describe('Homepage', () => {
-  test('loads and lists posts', async ({ page }) => {
-    await page.goto(`${BASE}/`);
+  test('lists posts on the site home page', async ({ page }) => {
+    await page.goto(`${new URL(BASE).origin}/`);
     await expect(page).toHaveTitle(/Vivek/);
-    const links = page.locator('a[href*="/posts/"]');
-    expect(await links.count()).toBeGreaterThanOrEqual(5);
+    const links = page.locator('#writing a[href*="/posts/"]');
+    expect(await links.count()).toBeGreaterThanOrEqual(ALL_POSTS.length);
+  });
+
+  test('/writing/ sends readers to the home page list', async ({ page }) => {
+    await page.goto(`${BASE}/`);
+    await expect(page).toHaveURL(/\/#writing$/);
   });
 
   test('all published posts are reachable', async ({ page }) => {

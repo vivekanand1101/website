@@ -4,9 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build && npm run build:writings && npm run build:slops",
-    "build:home": "vite build",
+    "dev": "npm run build:posts && vite",
+    "build": "npm run build:posts && vite build && npm run build:writings && npm run build:slops",
+    "build:home": "npm run build:posts && vite build",
+    "build:posts": "node scripts/build-posts.mjs",
     "build:writings": "hugo --minify -s writings -d ../dist/writing",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",

@@ -1,25 +1,11 @@
 {{- define "main" -}}
 
 {{- $pages := union .RegularPages .Sections -}}
-{{- if .IsHome -}}
-{{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections -}}
-<h1 class="sr-only">Writing</h1>
-{{- else if eq .Type "tags" -}}
+{{- if eq .Type "tags" -}}
 <h1>{{- .Title -}}</h1>
 {{- end -}}
 
-{{- $prev := 0 -}}
 {{- range $pages.GroupByDate "2006" -}}
-{{- $year := int .Key -}}
-{{- /* A long silence between two years of posts gets a line of its own. */ -}}
-{{- if and $.IsHome $prev (ge (sub $prev $year) 3) -}}
-<p class="gap" role="note">
-  <span class="gap-trail" aria-hidden="true"></span>
-  <span class="gap-text">I blinked and {{ sub $prev $year }} years passed.</span>
-  <span class="gap-trail" aria-hidden="true"></span>
-</p>
-{{- end -}}
-{{- $prev = $year -}}
 <h2 class="year">{{- .Key -}}</h2>
 <ul class="posts">
   {{- range .Pages -}}

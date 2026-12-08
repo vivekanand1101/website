@@ -5,7 +5,7 @@ Source for https://anandvivek.in: one repository, one Cloudflare Pages build, on
 | Path | Section | Built with |
 |---|---|---|
 | `/` | About (home page) | React, TypeScript and Vite (`src/`, `public/`) |
-| `/writing/` | Writing | [Hugo](https://gohugo.io/) (`writings/`) |
+| `/writing/posts/` | Posts, listed on the home page | [Hugo](https://gohugo.io/) (`writings/`) |
 
 `shared/site.css` holds the palette, type, header and footer every section uses. The header
 markup is repeated in three places; keep them in step when the nav changes:

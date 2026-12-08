@@ -9,3 +9,7 @@ p { margin: 0 0 20px; }
 .portrait { margin: 6px 0 0; order: -1; } /* portrait on the left on wide screens */
 .portrait img { display: block; width: 100%; height: 200px; object-fit: cover; object-position: 53% center; filter: grayscale(1); border: 1px solid var(--rule); }
 @media (max-width: 560px) { .hero { grid-template-columns: 1fr; gap: 24px; } .portrait { margin: 0; order: 0; } .portrait img { width: 100px; height: 120px; } h1 { font-size: 36px; } }
+/* Writing sits under the intro: one heading, then the year-grouped list. */
+.writing { border-top: 1px solid var(--rule); padding-top: 32px; scroll-margin-top: 24px; }
+.writing > h2 { font-size: 22px; font-weight: 700; line-height: 1.3; margin: 0; }
+.writing > div:first-of-type .year { margin-top: 20px; }

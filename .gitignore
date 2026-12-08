@@ -27,3 +27,6 @@ playwright-report
 
 # Cloudflare local runtime state
 .wrangler/
+
+# Written by scripts/build-posts.mjs during dev and build
+src/generated/
