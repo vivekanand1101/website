@@ -1,12 +1,12 @@
 # Vivek Anand
 
-> Personal site of Vivek Anand, from Kerai, a village in Bihar, India. Software engineering is part of his life alongside cricket and table tennis.
+> Personal site of Vivek Anand, a software engineer from Kerai, a village in Bihar, India.
 
-Vivek's current role is remote, so for now he works from home in Kerai. Professionally, he is a product engineer with roots in backend development. He works across the product lifecycle (product thinking, design, frontend and backend) and leads the teams that ship it, most recently at Barq and Virtual Internships.
+Vivek's current role is remote, so for now he works from home in Kerai. Professionally, he is a software engineer with roots in backend development. He works across the product lifecycle (product thinking, design, frontend and backend) and leads the teams that ship it, most recently at Barq and Virtual Internships.
 
 ## Personal site
 
-- [About](https://anandvivek.in/): Personal background, work, and interests. Email, LinkedIn and GitHub links are in the footer.
+- [About](https://anandvivek.in/): Background and work. Email, LinkedIn and GitHub links are in the footer.
 
 ## Writing
 
