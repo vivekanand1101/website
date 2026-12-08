@@ -18,7 +18,7 @@ Root `public/` holds the favicon and portrait used by every section.
 npm ci
 npm run dev      # home page only, http://localhost:8080
 npm run build    # whole site into dist/
-npx vite preview # serve dist/, including /writing/ and /slops/
+npx vite preview # serve dist/, including the posts under /writing/posts/ and /slops/
 ```
 
 `npm run build` needs Node, Hugo (extended) and Python 3.
@@ -30,8 +30,8 @@ hugo new content posts/my-new-post/index.md -s writings
 ```
 
 Edit the generated file, set `draft: false` when ready, then push. `hugo server -s writings`
-previews just the writing section (the shared portrait and favicon live at the site root, so
-they only show in a full build).
+previews a single post at `/posts/<slug>/`. The post list is on the home page, so check it with
+`npm run dev` or a full build.
 
 ## Cloudflare Pages build settings
 

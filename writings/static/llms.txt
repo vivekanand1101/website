@@ -2,14 +2,15 @@
 
 > Notes on software, systems, and lessons learned building them, by Vivek Anand, a software engineer from Kerai, Bihar, India, mostly working in backend development.
 
-These posts document work with Python, Django, PostgreSQL, asynchronous systems, Raspberry Pi, and the Pagure open-source project. They were written between 2016 and 2018; technical details describe the software and practices used at the time.
+Most of these posts were written between 2016 and 2018 and document work with Python, Django, PostgreSQL, asynchronous systems, Raspberry Pi, and the Pagure open-source project; technical details describe the software and practices used at the time. Newer posts cover AI agents and durable execution.
 
 ## About the author
 
-- [Personal site](https://anandvivek.in/): Personal background, interests, experience, and contact details.
+- [Personal site](https://anandvivek.in/): Background, work, contact details, and the list of every post.
 
 ## Published posts
 
+- [Durability in LangGraph, Vercel AI SDK and Pi-Durable](https://anandvivek.in/writing/posts/durability-langgraph-vercel-ai-sdk-pi-durable/)
 - [Django's transaction.on_commit](https://anandvivek.in/writing/posts/2018-12-18-djangos-transaction-on_commit/)
 - [Running Unique tasks in celery](https://anandvivek.in/writing/posts/2018-11-25-running-unique-tasks-in-celery/)
 - [Detecting USB Insertion/Removal using Python](https://anandvivek.in/writing/posts/2018-01-03-detecting-usb-insertion-removal-using-python/)
